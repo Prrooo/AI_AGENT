@@ -1,0 +1,73 @@
+Type 1 Error - (Color of text and background not changing according to the theme, therefore creating a problem of not being able to see the text in dark theme, fix: change the background color to match the theme)
+
+0. LOGIN
+-> Even if you log in through Doctor, Patient, or Admin,
+you see the same things and can access the Patient Portal, Doctor Portal, and Staff Portal. Ideally, you should only see the portal related to your
+field and should not be able to access other dashboards.
+
+1. https://telehealth.swarm.care/patient-portal
+ (admin login)
+
+-> Welcome back text with the user name has { Type 1 Error }
+
+-> When we click the search bar in the header, its background is not matching the background. It is currently green (all the time, irrespective of the theme),
+but it should change according to the theme.
+-> Notification button (I may refer to this button later as NB) on the left of { Message Care Team button } has a hardcoded number displayed; ideally, it should come from the backend.
+-> After clicking the NB button, it shows a list of hardcoded notifications, which ideally should come from the backend, and this list is fixed at the top-right position
+of the screen and stays there even if the user scrolls down the website. Ideally, it should stay with the NB button.
+-> In the (Today's Progress) section, the Day Streak and Weekly Adherence are hardcoded.
+
+-> Your Responsibilities Today may be referred to as YRT.
+  . There is a View All button next to the title that does nothing. It should present all the responsibilities for the current user in a scrollable list when clicked.
+  . Responsibilities are hardcoded.
+  . The title of Responsibilities and the time on the left have { Type 1 Error }.
+  . ( Can Improvement ON )
+    - (It will be nice if we add a Google Calendar feature here, using which the patient gets reminders through Google Calendar and can manage tasks throughout the day more easily.)
+
+-> Upcoming Appointments section
+  . All the appointments in this section are hardcoded.
+  . Schedule New Appointment button at the end of the section does nothing; it just opens an alert saying “Opening appointment scheduler...”.
+  . ( Can Improvement ON )
+    - It will be great if there is a reschedule button for every appointment; therefore, patients can see when they can get the next appointment if they miss one.
+    - This section should be scrollable, or we should add a button to see all appointments if the patient has more than 3–4 appointments.
+
+-> Your Care Team Section
+  . Hardcoded staff member contacts.
+  . Phone button per contact does nothing; it just pops up an alert saying “Calling Dr. Sarah Smith at (555) 123-4567...”.
+  . When we click the message button next to the phone icon button, it opens the message section in the middle of the page and makes the background
+  transparent, which does not cover the top part of the website. Ideally, it should cover the entire website, and the (Send Message Button) does not do anything.
+
+-> Messages section
+  . Hardcoded messages.
+  . The messages in this section show { Type 1 Error } if selected or hovered on.
+  . (View All Message) button does nothing; ideally, it should open a list where patients can view all their messages.
+  . ( Can Improvement ON )
+    - We can merge the (Messages) and (Your Care Team section) into one, and by clicking the contacts, the patient can view all the messages of that contact and then message or call them.
+
+-> Your Care Plan Goals
+  . All plans are hardcoded.
+  . ( Can Improvement ON )
+    - I think we can integrate some sort of app support in this to track physical activity and blood sugar levels (like the use of Apple Watch trackers or any other existing app that does that for us).
+
+-> Your Medications
+  . Hardcoded.
+  . All the medications inside this section show { Type 1 Error }.
+  . ( Can Improvement ON )
+    - It can have two sections or more to show currently active medication and medication that has been taken in the past by the patient,
+    with the name of the doctor who prescribed that medication to the patient.
+    - It can have an Add Medication button to add new medication, which will then be verified by the doctor.
+
+-> Your Care Journey
+  . All the information is hardcoded.
+  . Current Focus and How AI Helps You have { Type 1 Error }.
+
+2. https://telehealth.swarm.care/doctor-dashboard
+
+-> Search by name is not working.
+  . Creating UI issues when clicking the search button, and the same happens if we switch to smaller devices, like when viewing this page on a phone.
+-> Not a single button on this page is working or doing anything.
+
+3. https://telehealth.swarm.care/staff-dashboard
+
+-> { Type 1 Error } in Critical Alerts messages, Next Tasks messages, My Tasks section, Alerts, and the bottom section containing buttons: Check-in, Outreach, Document, Meds.
+-> Everything is hardcoded, and no button on this page is functional other than the Overview, My Tasks, Schedule, Workflows, and Alerts buttons.
